@@ -1,6 +1,6 @@
 # Ghulam Murtaza
 
-> SEO, GEO and AEO strategist with 8+ years of experience, 1,000+ projects delivered and a 4.9/5 rating as a Level 2 seller on Fiverr. Focus: driving revenue, not just rankings.
+> SEO, GEO and AEO strategist with 10+ years of experience, 1,000+ projects delivered and a 4.9/5 rating as a Level 2 seller on Fiverr. Focus: driving revenue, not just rankings.
 
 ## Services
 - Technical SEO: audits, crawlability, indexing, site speed, schema, Core Web Vitals
@@ -8,6 +8,10 @@
 - Off-Page SEO: authority backlinks, digital PR, guest posting
 - GEO (Generative Engine Optimization): getting brands cited in ChatGPT, Gemini and Perplexity answers
 - AEO (Answer Engine Optimization): featured snippets, People Also Ask, voice answers
+- Schema markup: JSON-LD for rich results and entities
+- Local SEO and Google Business Profile optimization
+- Keyword research, clustering and content strategy
+- Site recovery: hacked-site cleanup, redirects, canonical and indexing fixes
 - Platform SEO: Shopify and Wix
 
 ## Pages
