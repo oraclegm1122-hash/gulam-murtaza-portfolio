@@ -12,6 +12,8 @@
 - Local SEO and Google Business Profile optimization
 - Keyword research, clustering and content strategy
 - Site recovery: hacked-site cleanup, redirects, canonical and indexing fixes
+- Bing SEO: Bing Webmaster Tools, indexing and visibility in Bing and Copilot
+- Analytics: Google Analytics 4 (GA4) and Google Search Console reporting
 - Platform SEO: Shopify and Wix
 
 ## Pages
